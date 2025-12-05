@@ -1,4 +1,3 @@
-// ProfissionalSaude.java (Herança)
 public class ProfissionalSaude extends Pessoa {
     private String especialidade;
 

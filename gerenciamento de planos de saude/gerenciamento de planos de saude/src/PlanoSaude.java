@@ -1,4 +1,3 @@
-// PlanoSaude.java (Classe simples)
 public class PlanoSaude {
     private String nomePlano;
     private double valorMensalidade;
